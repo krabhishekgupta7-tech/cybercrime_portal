@@ -8,7 +8,7 @@ This project is a dynamic, responsive web application designed to streamline dat
 
 The project utilizes a standard frontend development stack to ensure compatibility, responsiveness, and ease of deployment.
 
-Frontend
+Frontend 
 
 HTML5 (HyperText Markup Language): Used for the semantic structure of the application, defining the layout, forms, and data tables.
 
