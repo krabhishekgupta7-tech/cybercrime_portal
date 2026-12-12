@@ -4,7 +4,7 @@ Project Report: Web-Based Management System
 
 This project is a dynamic, responsive web application designed to streamline data management and user interaction. Built using standard web technologies, the application provides a robust frontend interface for users and administrators to perform key operations such as authentication, data visualization, and record management (CRUD - Create, Read, Update, Delete). The system is designed with scalability in mind, currently utilizing browser-based storage with a roadmap for migration to a full backend infrastructure.
 
-2. Technology Stack
+2. Technology Stack 
 
 The project utilizes a standard frontend development stack to ensure compatibility, responsiveness, and ease of deployment.
 
